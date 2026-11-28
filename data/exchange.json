@@ -1,0 +1,320 @@
+{
+  "initial_count": 11,
+  "operations": {
+    "copy-to-vault": [
+      "host",
+      "boot",
+      "digests"
+    ],
+    "send-proof": [
+      "recipient",
+      "host",
+      "boot",
+      "digests"
+    ],
+    "withdraw-proof": [
+      "recipient",
+      "delivery",
+      "digests"
+    ],
+    "reclaim-local": [
+      "host",
+      "boot",
+      "digests"
+    ]
+  },
+  "events": [
+    {
+      "id": "audit-001",
+      "stream": "segments",
+      "at": "2026-12-02T07:01:00Z",
+      "body": {
+        "host": "north",
+        "boot": "b1",
+        "begin": 1,
+        "end": 5,
+        "previous": null,
+        "digest": "e138dfa3b1b76459f0c2e93ce28c6a931e59588017d09d487c13fbdfe46efb0c",
+        "raw_hex": "7b22686f7374223a226e6f727468222c22626f6f74223a226231222c22736571223a5b312c355d2c2270726576223a6e756c6c2c226c6162656c223a22e590afe58aa8e5b7a1e6a380227d"
+      }
+    },
+    {
+      "id": "audit-002",
+      "stream": "segments",
+      "at": "2026-12-02T07:03:00Z",
+      "body": {
+        "host": "north",
+        "boot": "b1",
+        "begin": 9,
+        "end": 14,
+        "previous": "dff9fd130e1b5b059e37751f78890a04cb806835751fd1b76493ba9e5ddc9d36",
+        "digest": "d9cb037daea828a6154d9a9d3eae4d897a9bdf9177daab8f659f87bbb667f78e",
+        "raw_hex": "7b22686f7374223a226e6f727468222c22626f6f74223a226231222c22736571223a5b392c31345d2c2270726576223a2264666639666431333065316235623035396533373735316637383839306130346362383036383335373531666431623736343933626139653564646339643336222c226c6162656c223a22e5a487e4bbbde6a380e69fa5227d"
+      }
+    },
+    {
+      "id": "audit-003",
+      "stream": "segments",
+      "at": "2026-12-02T07:05:00Z",
+      "body": {
+        "host": "north",
+        "boot": "b2",
+        "begin": 1,
+        "end": 5,
+        "previous": null,
+        "digest": "4c5a9ecf49bf88099f9abd4d499fd8c827527e382fe5fe555ac6b3b6a193c56e",
+        "raw_hex": "7b22686f7374223a226e6f727468222c22626f6f74223a226232222c22736571223a5b312c355d2c2270726576223a6e756c6c2c226c6162656c223a22e9878de590afe8bf90e7bbb4227d"
+      }
+    },
+    {
+      "id": "audit-004",
+      "stream": "witness",
+      "at": "2026-12-02T07:09:00Z",
+      "body": {
+        "witness": "W1",
+        "host": "north",
+        "boot": "b1",
+        "first": 1,
+        "last": 5,
+        "head": "e138dfa3b1b76459f0c2e93ce28c6a931e59588017d09d487c13fbdfe46efb0c",
+        "state": "accepted",
+        "rev": 1
+      }
+    },
+    {
+      "id": "audit-005",
+      "stream": "witness",
+      "at": "2026-12-02T07:10:00Z",
+      "body": {
+        "witness": "W1",
+        "host": "north",
+        "boot": "b1",
+        "first": 1,
+        "last": 14,
+        "head": "d9cb037daea828a6154d9a9d3eae4d897a9bdf9177daab8f659f87bbb667f78e",
+        "state": "accepted",
+        "rev": 1
+      }
+    },
+    {
+      "id": "audit-006",
+      "stream": "witness",
+      "at": "2026-12-02T07:10:00Z",
+      "body": {
+        "witness": "W1",
+        "host": "north",
+        "boot": "b2",
+        "first": 1,
+        "last": 5,
+        "head": "4c5a9ecf49bf88099f9abd4d499fd8c827527e382fe5fe555ac6b3b6a193c56e",
+        "state": "accepted",
+        "rev": 1
+      }
+    },
+    {
+      "id": "audit-007",
+      "stream": "storage",
+      "at": "2026-12-02T07:11:00Z",
+      "body": {
+        "host": "north",
+        "boot": "b1",
+        "digest": "e138dfa3b1b76459f0c2e93ce28c6a931e59588017d09d487c13fbdfe46efb0c",
+        "site": "vault",
+        "state": "readback"
+      }
+    },
+    {
+      "id": "audit-008",
+      "stream": "storage",
+      "at": "2026-12-02T07:11:00Z",
+      "body": {
+        "host": "north",
+        "boot": "b1",
+        "digest": "d9cb037daea828a6154d9a9d3eae4d897a9bdf9177daab8f659f87bbb667f78e",
+        "site": "vault",
+        "state": "accepted"
+      }
+    },
+    {
+      "id": "audit-009",
+      "stream": "requests",
+      "at": "2026-12-02T07:14:00Z",
+      "body": {
+        "recipient": "R1",
+        "request": "Q1",
+        "host": "north",
+        "boot": "b1",
+        "first": 1,
+        "last": 14
+      }
+    },
+    {
+      "id": "audit-010",
+      "stream": "deliveries",
+      "at": "2026-12-02T07:15:00Z",
+      "body": {
+        "id": "sent-a",
+        "recipient": "R1",
+        "host": "north",
+        "boot": "b1",
+        "digests": [
+          "e138dfa3b1b76459f0c2e93ce28c6a931e59588017d09d487c13fbdfe46efb0c"
+        ],
+        "state": "accepted"
+      }
+    },
+    {
+      "id": "audit-011",
+      "stream": "holds",
+      "at": "2026-12-02T07:16:00Z",
+      "body": {
+        "host": "north",
+        "boot": "b1",
+        "first": 9,
+        "last": 12,
+        "active": true,
+        "rev": 1
+      }
+    },
+    {
+      "id": "audit-012",
+      "stream": "segments",
+      "at": "2026-12-02T07:02:00Z",
+      "body": {
+        "host": "north",
+        "boot": "b1",
+        "begin": 6,
+        "end": 8,
+        "previous": "e138dfa3b1b76459f0c2e93ce28c6a931e59588017d09d487c13fbdfe46efb0c",
+        "digest": "dff9fd130e1b5b059e37751f78890a04cb806835751fd1b76493ba9e5ddc9d36",
+        "raw_hex": "7b22686f7374223a226e6f727468222c22626f6f74223a226231222c22736571223a5b362c385d2c2270726576223a2265313338646661336231623736343539663063326539336365323863366139333165353935383830313764303964343837633133666264666534366566623063222c226c6162656c223a22e69d83e99990e5a48de6a0b8227d"
+      }
+    },
+    {
+      "id": "audit-013",
+      "stream": "storage",
+      "at": "2026-12-02T08:01:00Z",
+      "body": {
+        "host": "north",
+        "boot": "b1",
+        "digest": "dff9fd130e1b5b059e37751f78890a04cb806835751fd1b76493ba9e5ddc9d36",
+        "site": "vault",
+        "state": "readback"
+      }
+    },
+    {
+      "id": "audit-014",
+      "stream": "storage",
+      "at": "2026-12-02T08:01:00Z",
+      "body": {
+        "host": "north",
+        "boot": "b1",
+        "digest": "d9cb037daea828a6154d9a9d3eae4d897a9bdf9177daab8f659f87bbb667f78e",
+        "site": "vault",
+        "state": "readback"
+      }
+    },
+    {
+      "id": "audit-015",
+      "stream": "deliveries",
+      "at": "2026-12-02T08:02:00Z",
+      "body": {
+        "id": "sent-bc",
+        "recipient": "R1",
+        "host": "north",
+        "boot": "b1",
+        "digests": [
+          "dff9fd130e1b5b059e37751f78890a04cb806835751fd1b76493ba9e5ddc9d36",
+          "d9cb037daea828a6154d9a9d3eae4d897a9bdf9177daab8f659f87bbb667f78e"
+        ],
+        "state": "accepted"
+      }
+    },
+    {
+      "id": "audit-016",
+      "stream": "cleanup",
+      "at": "2026-12-02T08:03:00Z",
+      "body": {
+        "id": "reclaim-a-b",
+        "host": "north",
+        "boot": "b1",
+        "digests": [
+          "e138dfa3b1b76459f0c2e93ce28c6a931e59588017d09d487c13fbdfe46efb0c",
+          "dff9fd130e1b5b059e37751f78890a04cb806835751fd1b76493ba9e5ddc9d36"
+        ],
+        "state": "unknown"
+      }
+    },
+    {
+      "id": "audit-017",
+      "stream": "segments",
+      "at": "2026-12-02T07:02:00Z",
+      "body": {
+        "host": "north",
+        "boot": "b1",
+        "begin": 6,
+        "end": 8,
+        "previous": "e138dfa3b1b76459f0c2e93ce28c6a931e59588017d09d487c13fbdfe46efb0c",
+        "digest": "1fb7fcc52d8814c11467e1594aa83aab91cc173615377313990f7fb1693fc135",
+        "raw_hex": "7b22686f7374223a226e6f727468222c22626f6f74223a226231222c22736571223a5b362c385d2c2270726576223a2265313338646661336231623736343539663063326539336365323863366139333165353935383830313764303964343837633133666264666534366566623063222c226c6162656c223a22e58fa6e4b880e69da5e6ba90e8aeb0e5bd95227d"
+      }
+    },
+    {
+      "id": "audit-018",
+      "stream": "witness",
+      "at": "2026-12-02T08:04:00Z",
+      "body": {
+        "witness": "W1",
+        "host": "north",
+        "boot": "b1",
+        "first": 1,
+        "last": 14,
+        "head": "d9cb037daea828a6154d9a9d3eae4d897a9bdf9177daab8f659f87bbb667f78e",
+        "state": "withdrawn",
+        "rev": 2
+      }
+    },
+    {
+      "id": "audit-019",
+      "stream": "witness",
+      "at": "2026-12-02T08:05:00Z",
+      "body": {
+        "witness": "W2",
+        "host": "north",
+        "boot": "b1",
+        "first": 1,
+        "last": 8,
+        "head": "1fb7fcc52d8814c11467e1594aa83aab91cc173615377313990f7fb1693fc135",
+        "state": "accepted",
+        "rev": 1
+      }
+    },
+    {
+      "id": "audit-020",
+      "stream": "storage",
+      "at": "2026-12-02T08:06:00Z",
+      "body": {
+        "host": "north",
+        "boot": "b1",
+        "digest": "dff9fd130e1b5b059e37751f78890a04cb806835751fd1b76493ba9e5ddc9d36",
+        "site": "vault",
+        "state": "unavailable"
+      }
+    },
+    {
+      "id": "audit-021",
+      "stream": "cleanup",
+      "at": "2026-12-02T08:07:00Z",
+      "body": {
+        "id": "reclaim-a-b",
+        "host": "north",
+        "boot": "b1",
+        "digests": [
+          "e138dfa3b1b76459f0c2e93ce28c6a931e59588017d09d487c13fbdfe46efb0c",
+          "dff9fd130e1b5b059e37751f78890a04cb806835751fd1b76493ba9e5ddc9d36"
+        ],
+        "state": "effective"
+      }
+    }
+  ]
+}
